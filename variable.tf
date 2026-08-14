@@ -1,25 +1,20 @@
 variable "vpc_cidr" {
-  description = "CIDR block for the VPC"
-  type        = string
+  type = string
 }
 
 variable "public_subnet_cidr" {
-  description = "CIDR block for the public subnet"
-  type        = string
+  type = string
 }
 
 variable "private_subnet_cidr" {
-  description = "CIDR block for the private subnet"
-  type        = string
+  type = string
 }
 
 variable "availability_zone" {
-  description = "Availability Zone for the subnets"
-  type        = string
+  type = string
 }
 
 variable "vpc_name" {
-  description = "Name tag for the VPC"
-  type        = string
-  default     = "dev-vpc"
+  type    = string
+  default = "dev-vpc"
 }
